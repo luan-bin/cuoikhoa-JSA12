@@ -4,6 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Eclipse Cinema – Thế Giới Điện Ảnh</title>
+  <link rel="icon" href="assets/favicon.ico" sizes="any" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="assets/favicon-180.png" />
   <link rel="stylesheet" href="CSS/home.css" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;500;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet" />
@@ -15,16 +18,17 @@
   <nav class="navbar" id="navbar">
     <div class="nav-container">
 
-      <a href="#" class="nav-logo">
+      <a href="index.html" class="nav-logo">
         <span class="logo-icon"><i class="fas fa-film"></i></span>
         <span class="logo-text"><span class="logo-accent">ECLIPSE</span> CINEMA</span>
       </a>
 
       <ul class="nav-links" id="navLinks">
-        <li><a href="#" class="nav-link active">Trang Chủ</a></li>
+        <li><a href="index.html" class="nav-link active">Trang Chủ</a></li>
         <li><a href="#now-playing" class="nav-link">Đang Chiếu</a></li>
         <li><a href="#upcoming" class="nav-link">Sắp Chiếu</a></li>
         <li><a href="#top-rated" class="nav-link">Đánh Giá Cao</a></li>
+        <li><a href="browse.html" class="nav-link">Khám Phá</a></li>
 
         <!-- Genre Dropdown -->
         <li class="dropdown">
@@ -61,10 +65,10 @@
               </div>
             </div>
             <ul class="user-menu-list">
-              <li><a href="#"><i class="fas fa-user"></i> Hồ Sơ</a></li>
-              <li><a href="#"><i class="fas fa-heart"></i> Yêu Thích</a></li>
-              <li><a href="#"><i class="fas fa-clock"></i> Xem Sau</a></li>
-              <li><a href="#"><i class="fas fa-cog"></i> Cài Đặt</a></li>
+              <li><a href="profile.html"><i class="fas fa-user"></i> Hồ Sơ</a></li>
+              <li><a href="profile.html#favorites"><i class="fas fa-heart"></i> Yêu Thích</a></li>
+              <li><a href="profile.html#watchlist"><i class="fas fa-clock"></i> Xem Sau</a></li>
+              <li><a href="profile.html#settings"><i class="fas fa-cog"></i> Cài Đặt</a></li>
               <li class="menu-divider"></li>
               <li><a href="login.html" class="logout-link"><i class="fas fa-sign-out-alt"></i> Đăng Xuất</a></li>
             </ul>
@@ -138,15 +142,6 @@
       <!-- Movie cards injected by JS -->
     </div>
   </section>
-
-  <!-- ══════════════════════ PROMO BANNER ══════════════════════ -->
-  <div class="promo-banner">
-    <div class="promo-content">
-      <h3>🎬 Đặt Vé Ngay Hôm Nay</h3>
-      <p>Trải nghiệm điện ảnh đỉnh cao với màn hình IMAX & Dolby Atmos</p>
-      <a href="#" class="promo-btn">Xem Lịch Chiếu</a>
-    </div>
-  </div>
 
   <!-- ══════════════════════ UPCOMING ══════════════════════ -->
   <section class="section" id="upcoming">
@@ -237,6 +232,8 @@
   <!-- Toast Notification -->
   <div class="toast" id="toast"></div>
   <script src="JS/auth.js"></script>
+  <script src="JS/config.js"></script>
+  <script src="JS/api.js"></script>
   <script src="JS/home.js"></script>
 </body>
 </html>
